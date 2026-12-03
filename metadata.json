@@ -1,0 +1,6 @@
+{
+  "name": "Gesture Party",
+  "description": "A real-time webcam hand gesture arcade game powered by MediaPipe Hand Landmarker.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
