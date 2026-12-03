@@ -312,7 +312,7 @@ export default function App() {
       if (!handLandmarkerRef.current) {
         let vision;
         try {
-          vision = await FilesetResolver.forVisionTasks('/wasm');
+          vision = await FilesetResolver.forVisionTasks(`${import.meta.env.BASE_URL}wasm`);
         } catch {
           vision = await FilesetResolver.forVisionTasks(CDN_WASM_URL);
         }
